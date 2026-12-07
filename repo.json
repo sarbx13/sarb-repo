@@ -1,9 +1,12 @@
 
 {
   "name": "Sarb Repo",
-  "description": "Sarb Repo - Personal Extensions",
+  "description": "Sarb Repo - Personal Indian and International Extensions",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json"
+    "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json",
+    "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/builds/plugins.json",
+    "https://raw.githubusercontent.com/MrXtron/CloudStream-Extension/refs/heads/builds/ExtPlugins.json",
+    "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json"
   ]
 }
