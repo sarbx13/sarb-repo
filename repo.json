@@ -4,6 +4,6 @@
   "description": "Sarb Repo - Personal Cloudstream Extensions",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json"
+    "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json"
   ]
 }
