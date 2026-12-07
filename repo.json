@@ -1,7 +1,9 @@
 
 {
   "name": "Sarb Repo",
-  "description": "Personal Cloudstream extensions collection - Hindi, Punjabi, English, Anime, Kids and Live TV",
+  "description": "Sarb Repo - Personal Cloudstream Extensions",
   "manifestVersion": 1,
-  "pluginLists": []
+  "pluginLists": [
+    "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json"
+  ]
 }
